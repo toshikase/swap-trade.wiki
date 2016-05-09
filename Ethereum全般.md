@@ -1,9 +1,11 @@
-### Solファイル
-
-Solファイルは以下のように記述。
-変数型は以下２つ
+### 変数型
+以下2種類
 * uint(整数)　※floatは無い。全て整数で表す。単位はwei
 * address(文字列)
+
+### Solファイル書き方
+
+Solファイルは以下のように記述。
 
 ```
 contract MultiplyContract{
